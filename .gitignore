@@ -1,0 +1,5 @@
+# Dependencies and local environment files for all assignments
+node_modules/
+.env
+.env.*
+!.env.example
